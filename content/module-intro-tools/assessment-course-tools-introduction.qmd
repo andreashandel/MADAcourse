@@ -39,11 +39,12 @@ If you get stuck (quite possible), check the materials listed in the **Resources
 
 ## Pre-requisites
 
-You should have gone through all content in this module and all relevant courses on the [MDS Tools site](https://andreashandel.github.io/mds-tools/). 
+You should have gone through all content in this module and all relevant courses on the [MDS Tools website](https://andreashandel.github.io/mds-tools/). 
+The **a brief introduction to AI tools** course is especially important to go through, even if you are familiar with the other tools (or AI). 
 
 ## Instructions
 
-To execute this exercise, follow the instructions in the [Portfolio Creation Course](https://andreashandel.github.io/mds-tools/courses/courses.html) on the MDS website.
+To execute this exercise, follow the instructions in the _Portfolio Creation Course_ on the [MDS tools website](https://andreashandel.github.io/mds-tools/courses/courses.html).
 
 ::: emphasis
 Once your website is up and running, don't forget to post the link into the `introductions` channel!

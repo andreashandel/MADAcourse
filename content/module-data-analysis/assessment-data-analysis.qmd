@@ -7,11 +7,20 @@ subtitle: ""
 
 Get the quiz sheet for this module from the general [**Assessments**](../../courseinfo/assessments-overview.qmd) page. Fill it in, then submit to the online grading system before the deadline.
 
+
 # Discussion
 
-Look online and find an example of a research project that provides (or claims to provide) all materials to allow reproduction of results, similar to Dr. Brian McKay's project I shared with you. If you are able, download the materials and see if you can reproduce things. I suggest you focus on projects that are done with our set of tools (R/Quarto, etc.), but that's not required. Report the project you found and your experience being able (or not) to reproduce it as a post in the *Module 2 Discussion* channel. **Do so by Wednesday 5pm.**
+This discussion has two parts.
+
+First, tell us about a data analysis (in a peer-reviewed paper or otherwise) that you find very interesting and inspiring, and say why.
+
+Second, the reading for this module covered the different main parts of an analysis. Which of these parts do you think you are currently the most comfortable with, and which parts do you think you need to work on the most? And for any data analysis you have done, how have you integrated AI tools into the various parts and how did it go? 
+
+Post in the discussion channel for this module. **Do so by Wednesday 5pm.**
 
 Then take a look at a few of your classmates' postings and discuss/comment on what they found. **Do so by the Friday deadline.**
+
+
 
 # Exercise
 

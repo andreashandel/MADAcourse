@@ -29,7 +29,7 @@ Some things that might send you around in circles (or hopefully spirals) are:
 -   Evaluating results indicate that something 'isn't quite right' and needs to be fixed.
 -   New analysis based on a better understanding of the data and how to best analyze the data and present results.
 
-In the introductory chapter of their great book [*R for Data Science (R4DS)*](https://r4ds.hadley.nz/), Garrett Grolemund and Hadley Wickham have a similar diagram. [Check out the figure and read through the introductory chapter.](https://r4ds.hadley.nz/intro.html)
+The introductory chapter of the book [*R for Data Science (R4DS)*](https://r4ds.hadley.nz/) has a similar diagram. [Check out the figure and read through the introductory chapter.](https://r4ds.hadley.nz/intro.html)
 
 Note that the process of getting the data ready for analysis goes by different names often used slightly differently by different people. In my figure above, I separated *cleaning* and *pre-processing*, while in the R4DS chapter and figure, they distinguish between *tidying* and *transforming* and together call them *wrangling* (some people also say *munging*). Sometimes, these terms mean a specific part of the cleaning process, sometimes they are used interchangeably. You need to guess from the context what is meant, but often you can think of these terms as all having similar meanings.
 

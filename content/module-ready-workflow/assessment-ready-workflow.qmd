@@ -12,9 +12,9 @@ Get the quiz sheet for this module from the general [**Assessments**](../../cour
 
 # Discussion
 
-Describe (at least) one feature of the READy workflow that you found surprising, or unintuitive or confusing, or something you think is missing or you can think of a alternative and possibly better way of doing things.
+Look online and find an example of a research project that provides (or claims to provide) all materials to allow reproduction of results, similar to Dr. Brian McKay's project I shared with you. If you are able, download the materials and see if you can reproduce things. I suggest you focus on projects that are done with our set of tools (R/Quarto, etc.), but that's not required. Report the project you found and your experience being able (or not) to reproduce it as a post in the discussion channel for this module. **Do so by Wednesday 5pm.**
 
-Then comment/reply to your classmates posts.
+Then take a look at a few of your classmates' postings and discuss/comment on what they found. **Do so by the Friday deadline.**
 
 
 # Exercise
