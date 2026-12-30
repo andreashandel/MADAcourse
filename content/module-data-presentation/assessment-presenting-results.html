@@ -248,10 +248,10 @@ ul.task-list li input[type="checkbox"] {
   <li><a href="#discussion" id="toc-discussion" class="nav-link" data-scroll-target="#discussion">Discussion</a></li>
   <li><a href="#exercise" id="toc-exercise" class="nav-link" data-scroll-target="#exercise">Exercise</a>
   <ul class="collapse">
-  <li><a href="#find-a-graph-to-reproduce" id="toc-find-a-graph-to-reproduce" class="nav-link" data-scroll-target="#find-a-graph-to-reproduce">Find a graph to reproduce</a></li>
   <li><a href="#setup" id="toc-setup" class="nav-link" data-scroll-target="#setup">Setup</a></li>
-  <li><a href="#get-the-data" id="toc-get-the-data" class="nav-link" data-scroll-target="#get-the-data">Get the data</a></li>
-  <li><a href="#re-create-the-original-graph" id="toc-re-create-the-original-graph" class="nav-link" data-scroll-target="#re-create-the-original-graph">Re-create the original graph</a></li>
+  <li><a href="#find-data" id="toc-find-data" class="nav-link" data-scroll-target="#find-data">Find data</a></li>
+  <li><a href="#create-some-static-visuals" id="toc-create-some-static-visuals" class="nav-link" data-scroll-target="#create-some-static-visuals">Create some static visuals</a></li>
+  <li><a href="#create-some-dynamic-visuals" id="toc-create-some-dynamic-visuals" class="nav-link" data-scroll-target="#create-some-dynamic-visuals">Create some dynamic visuals</a></li>
   <li><a href="#create-a-publication-quality-table" id="toc-create-a-publication-quality-table" class="nav-link" data-scroll-target="#create-a-publication-quality-table">Create a publication quality table</a></li>
   <li><a href="#finish-up" id="toc-finish-up" class="nav-link" data-scroll-target="#finish-up">Finish up</a></li>
   </ul></li>
@@ -281,7 +281,7 @@ ul.task-list li input[type="checkbox"] {
     <div>
     <div class="quarto-title-meta-heading">Last updated</div>
     <div class="quarto-title-meta-contents">
-      <p class="date-modified">2026-04-02</p>
+      <p class="date-modified">2026-12-30</p>
     </div>
   </div>
     
@@ -298,41 +298,36 @@ ul.task-list li input[type="checkbox"] {
 </section>
 <section id="discussion" class="level1">
 <h1>Discussion</h1>
-<p>Take a look at some of the presentations your classmates created and provide feedback. Hopefully, by looking at the different examples and code, you get a good idea for what can be done.</p>
+<p>Take a look at some of the presentations your classmates created for this week’s exercise and provide feedback. Hopefully, by looking at the different examples and code, you get a good idea for what can be done.</p>
 </section>
 <section id="exercise" class="level1">
 <h1>Exercise</h1>
 <p>This week is another solo exercise. Post it by Wednesday evening so your classmates can look at it and comment. (Of course, feel free to improve further after that, based on what you learn from other examples).</p>
-<p>For this exercise, you are asked to create a professional-looking graph and a professional looking table based on data you find online. This exercise will go into your portfolio.</p>
+<p>For this exercise, you are asked to create a professional-looking graph, a professional looking table, and some interactive elements. This exercise will go into your portfolio.</p>
 <p>For motivation take a quick look at <a href="https://simplystatistics.org/posts/2019-08-28-you-can-replicate-almost-any-plot-with-ggplot2/">Rafael Irizarry’s blog post</a> (the author of the IDS book we’ve been using). You don’t need to read the blog post in detail, but skim through it. He shows how one can use R and ggplot to reproduce figures that look very similar to professional ones. You’ll see that it usually doesn’t require that many lines of code to get an outstanding looking figure!</p>
-<p>We’ll try to do that ourselves.</p>
-<section id="find-a-graph-to-reproduce" class="level2">
-<h2 class="anchored" data-anchor-id="find-a-graph-to-reproduce">Find a graph to reproduce</h2>
-<p>Find an interesting graph from a news website. The main requirements are that the original graph must be interesting and good looking (a basic scatter plot is not enough), AND that the graph is freely available online, not behind a pay-wall. Ideally, the data that went into making the graph should be available too. If it is not, you will have to go through the extra step of extracting the data from the graph using tools like <a href="https://datathief.org/">DataThief</a> or <a href="https://automeris.io/WebPlotDigitizer/">WebPlotDigitizer</a>.</p>
-<p>One suggestion is to look at graphs from <a href="https://fivethirtyeight.com/">FiveThirtyEight</a>. They are known to produce high-quality graphs, and for some of their stories and figures, they also provide the <a href="https://data.fivethirtyeight.com/">original data source</a>. Good starting points for a chart from FiveThirtyEight might be their annual summaries of weirdest charts, which you can find here for <a href="https://fivethirtyeight.com/features/our-47-weirdest-charts-from-2015/">2015</a>, <a href="https://fivethirtyeight.com/features/the-52-best-and-weirdest-charts-we-made-in-2016/">2016</a>, <a href="https://fivethirtyeight.com/features/the-45-best-and-weirdest-charts-we-made-in-2018/">2018</a>, <a href="https://fivethirtyeight.com/features/the-56-best-and-weirdest-charts-we-made-in-2019/">2019</a>, <a href="https://fivethirtyeight.com/features/the-40-weirdest-and-best-charts-we-made-in-2020/">2020</a>, <a href="https://fivethirtyeight.com/features/our-51-best-and-weirdest-charts-of-2021/">2021</a>, <a href="https://fivethirtyeight.com/features/best-charts-2022/">2022</a>, <a href="https://abcnews.go.com/538/25-coolest-charts-made-2023/story?id=105358742">2023</a>. (No, I don’t know why there’s no 2017.) Or you can go straight to <a href="https://data.fivethirtyeight.com/">their data</a>, and see what graphs they produced with it and find a good one.</p>
-<p>If you can’t find a graph on FiveThirtyEight that you like and would like to reproduce, you can also check out other major news outlets (USA Today, NY Times, Wall Street Journal, The Guardian, etc.).</p>
-</section>
+<p>In the past, this exercise asked you to re-create an exisiting figure, like in Rafael’s post. However, Rafael’s post is <strong>rather outdated</strong>, given the rapid AI development. What took time and effort just a few years ago is now very easily doable with AI tools. You can ask an AI tool to generate code for you to create a figure, and then you can modify it to make it look even better. At this point, writing the code to get what you want has become the easy part. What is still more challening is to try and figure out the best way to visualize things.</p>
+<p>So instead, the goal is to come up with your own figure and table, and to make them look professional. You can and should use AI tools to help you with that. For some inspiration, check out some of the galleries listed at the bottom of <a href="https://www.yan-holtz.com/">Yan Holtz’ website</a>.</p>
 <section id="setup" class="level2">
 <h2 class="anchored" data-anchor-id="setup">Setup</h2>
 <p>This exercise will be part of your portfolio and will live in the <code>presentation-exercise</code> folder. Create that folder and place your data (see next) in that folder. Then create a file called <code>presentation-exercise.qmd</code>, which will contain your code and explanation for this exercise.</p>
 </section>
-<section id="get-the-data" class="level2">
-<h2 class="anchored" data-anchor-id="get-the-data">Get the data</h2>
-<p>As mentioned, you either need to have the data in a file, or you need to extract it from the graph and place it into a file. I recommend a CSV file. Place it into the <code>presentation-exercise</code> folder.</p>
+<section id="find-data" class="level2">
+<h2 class="anchored" data-anchor-id="find-data">Find data</h2>
+<p>Find some interesting dataset online. It should be free to get, small enough that you can easily download and put in your GitHub repository, and it should be interesting enough that you can create a nice looking graph and table from it. Place it into the <code>presentation-exercise</code> folder. If you are stuck finding some interesting data, you could check out the <a href="https://github.com/rfordatascience/tidytuesday">tidytuesday website</a>.</p>
 </section>
-<section id="re-create-the-original-graph" class="level2">
-<h2 class="anchored" data-anchor-id="re-create-the-original-graph">Re-create the original graph</h2>
-<p>Write R code to re-create the original graph. An AI tool is likely very helpful for this. You will likely have to go through multiple iterations of asking the AI to update the code/figure. Document (some of) your AI prompts. You can also do some manual coding to ensure the final product looks as close as possible to the original figure. You will likely want to use ggplot2 &amp; friends, but if you want to use base R, lattice or another plotting approach that’s ok too, as long as everything happens with R code.</p>
-<p>You should end up with a Quarto file that shows some of your AI prompts, possibly intermediate code that the AI returned, and finally a chunk of code that loads/takes the data and re-produces the original plot as closely as possible. Also show the original plot in youe Quarto file next/below your reproduction for comparison.</p>
-<div class="note">
-<p>If you already feel comfortable making high-quality graphs with <code>ggplot2</code> and want to try something different, feel free to create an interactive graph using one of the many options for that (e.g., Shiny, plotly). You can also recreate a previous static graph and make it interactive (e.g., allowing people to turn on/off specific parts).</p>
-</div>
+<section id="create-some-static-visuals" class="level2">
+<h2 class="anchored" data-anchor-id="create-some-static-visuals">Create some static visuals</h2>
+<p>Write R code (or guide AI to do so) to create one or several professional looking graphs. You’ll likely have to explore the data a bit first and make some interim plots, but those should not go into your main quarto file. Your file should just contain the “final”, good-looking visuals.</p>
+<p>Explain as part of your Quarto files your thoughts, your approach, relevant AI prompts, and any other useful information that allows the reader to understand what you did, why and how.</p>
+</section>
+<section id="create-some-dynamic-visuals" class="level2">
+<h2 class="anchored" data-anchor-id="create-some-dynamic-visuals">Create some dynamic visuals</h2>
+<p>This was really hard before AI, so I have never before asked for it 😄, but now with AI you should be able to handle it. Guide AI to help you make some interactive visualizations based on the data. They need to be able to work once you post your repository to GitHub and publish it as a website. You might want to tell AI that constraint and also test at the end that the interactive visuals work on your website. It’s completely up to you what kind of interactive/dynamic visualizations you create, but it should be high quality.</p>
 </section>
 <section id="create-a-publication-quality-table" class="level2">
 <h2 class="anchored" data-anchor-id="create-a-publication-quality-table">Create a publication quality table</h2>
-<p>For this part, the easiest approach is to use the same data you used for the graph (or a subset of the data) and create a nice looking table.</p>
-<p>Alternatively, find a good-looking table somewhere online and try to recreate it. Of course, you need all data necessary to re-create the table.</p>
-<p>Your table should be appropriately formatted to display some type of potentially interesting result. Your table should take up at most one standard letter-sized page if printed and should summarize information in a useful way (not just list the raw data, but for instance show summary statistics such as mean, percentage, etc.).</p>
+<p>Finally, use the data to create a publication quality table. In fact, we are going beyond the fairly boring tables you see in papers. Here is what I want you to do (and of course, I assume you’ll be asking AI for help).</p>
+<p>Your table should be nicely formatted to display some type of potentially interesting result. Your table should should summarize information in a useful way (not just list the raw data, but for instance show summary statistics such as mean, percentage, etc.).</p>
 <p>Your table must contain an example of each of the following:</p>
 <ul>
 <li>Formatted text which can be bold, italic, etc.</li>
@@ -347,14 +342,15 @@ ul.task-list li input[type="checkbox"] {
 <li>Automatically applied (not manual) conditional formatting (potentially overlapping with formatted or colored text/cells)</li>
 <li>Interactive features</li>
 </ul>
-<p>As always you are welcome and encouraged to use an AI tool to get started. It is up to you which package you use to make the table. No matter what R package you use to make the table, it should look professional, visually pleasing, and nicely convey the information. For inspiration, you can for instance check out <a href="https://community.rstudio.com/c/table-gallery/64">this R table gallery</a>. The R graph gallery also has a <a href="https://r-graph-gallery.com/table.html">section on tables</a>.</p>
+<p>As always you are welcome and encouraged to use an AI tool to get started. It is up to you which package you use to make the table. No matter what R package you use to make the table, it should look professional, visually pleasing, and nicely convey the information.</p>
 <div class="note">
-<p>As for the graphs, if you want to challenge yourself, you can try to make your table interactive. There are several good R packages that allow you to create interactive tables inside a Quarto document. Interactivity only works if your output format is HTML, it won’t work for pdf or word. But in your case it’s part of your website, so it’s HTML and can include interactivity.</p>
+<p>As a bonus, you can try to make your table interactive.</p>
 </div>
 <p>Add the code and explanatory text (e.g., your AI prompts) into the same <code>presentation-exercise.qmd</code> Quarto document. You should end up with code that takes some data and generates a nice-looking table.</p>
 </section>
 <section id="finish-up" class="level2">
 <h2 class="anchored" data-anchor-id="finish-up">Finish up</h2>
+<p>Make sure your <code>presentation-exercise.qmd</code> file is complete and renders correctly. Make sure that all your visuals and tables are working correctly and look good.</p>
 <p>Once all done, edit the <code>_quarto.yml</code> file to include an entry for this exercise. Re-build your website and make sure that your new exercise shows up nicely and is reachable through the main menu. Then, post the link to your exercise page into the <strong>discussion</strong> channel for this module. Do that <strong>by Wednesday</strong> so your classmates can take a look and comment by Friday.</p>
 
 
